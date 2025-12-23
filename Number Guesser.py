@@ -1,14 +1,14 @@
 import random
 
 print("Welcome to the Number Guesser Game!") 
-random_number = random.randint(1,100)
+random_number = random.randint(1,10)
 attempts=0
 
 while True:
     attempts += 1
-    user_guess = input("Please enter your guess (between 1 and 100) :" )
+    user_guess = input("Please enter your guess (between 1 and 10) :" )
     if not user_guess.isdigit():
-        print("Invalid input. Please enter a number between 1 and 100.")
+        print("Invalid input. Please enter a number between 1 and 10.")
         continue
     user_guess = int(user_guess)
     if user_guess==random_number:
